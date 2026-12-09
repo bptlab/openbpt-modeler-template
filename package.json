@@ -23,8 +23,8 @@
     "README.md"
   ],
   "scripts": {
-    "lint": "eslint . --ext .js",
-    "lint:fix": "eslint . --ext .js --fix",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
     "format": "prettier --write .",
     "build:icons": "node scripts/build-icons.js"
   },
@@ -42,11 +42,11 @@
     "tiny-svg": "^4.1.4"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "eslint": "^10.16.0",
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-prettier": "^5.5.7",
-    "fs-extra": "^11.4.1",
-    "glob": "^15.0.3",
+    "globals": "^17.15.0",
     "prettier": "^3.10.2",
     "svgo": "^4.1.0"
   }
