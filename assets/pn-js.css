@@ -5,7 +5,7 @@
 .djs-context-pad .entry.active {
   color: var(--popup-header-entry-selected-color);
   border: solid 1px var(--popup-header-entry-selected-color);
-  background-color: var(--popup-header-entry-selected-background-color);
+  background-color: transparent;
   font-size: 20px;
 }
 
